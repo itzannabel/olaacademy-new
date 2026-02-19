@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HANDS ON PRACTICE </title>
+    <link rel="stylesheet" href="hands on.css">
+</head>
+<body>
+    <header>
+    <nav>
+        <a href="https://www.youtube.com/">YOUTUBE</a>
+        <a href="https://animepahe.si/?page=2">ANIME</a>
+        <a href="https://nkiri.org/">KOREAN MOVIES</a>
+    </nav>
+</header>
+    <article> 
+        <ol>
+            <li>my hobby is making money in trillions of dollars</li>
+            <li>my favourite food is rice and stew i love any type of rice</li>
+            <li> my home town is benin a very chill place</li>
+        </ol>
+    </article>
+    <footer> <p> founder of this website MIKE ADOGAME ANNABEL she was a student of benson idahosa university has international certificates in different technical courses</p></footer>
+
+    <canvas id="thefirst" height="500" width="600" style="border: 20px solid black;"></canvas>
+    <script> 
+        function draw_rect () {
+            var a_canvas = document.getElementById("thefirst");
+            var a_context = document.getcontext("2d");
+            a_context.fillstyle = "blue"
+            a_context.fillRect(50,25,150,100);
+            
+        }
+        </script>
+        <button onclick="draw_rect()">Draw Rectangle</button>
+</body>
+</html>
